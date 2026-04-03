@@ -1,5 +1,22 @@
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
+## Prerequisites
+
+Install dependencies (required after cloning or when `package.json` changes):
+
+```bash
+npm install
+```
+
+If you see `Module not found` for `@base-ui/react`, `tailwind-merge`, `@tailwindcss/postcss`, etc., remove old installs and reinstall:
+
+```bash
+rm -rf node_modules .next
+npm install
+```
+
+Use **Node.js ≥ 22.13** (or 20.19+) to avoid `npm warn EBADENGINE` from ESLint-related packages.
+
 ## Getting Started
 
 First, run the development server:
